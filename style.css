@@ -1,0 +1,332 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100vw;
+    height: 100vh;
+    /* margin-top: 50px; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    background: linear-gradient(45deg,
+            rgba(255, 0, 150, 0.5),
+            /* Pink with 50% transparency */
+            rgba(0, 204, 255, 0.5)
+            /* Cyan with 50% transparency */
+        );
+
+
+}
+
+h1 {
+    /* margin-bottom: 50px; */
+    color: black;
+}
+
+
+
+.upper {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.btn {
+    background-color: rgba(255, 255, 255, 0.2);
+    /* 20% transparent white */
+    border: 2px solid #3498db;
+    /* Blue border */
+    color: #3498db;
+    /* Blue text */
+    padding: 10px 20px;
+    font-size: 16px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 20px;
+    /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    /* Shadow with 20% opacity */
+    transition: background-color 0.3s, box-shadow 0.3s;
+    /* Smooth transition */
+}
+
+.btn:hover {
+    background-color: rgba(52, 152, 219, 0.2);
+    /* Slightly more opaque blue on hover */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    /* Larger shadow on hover */
+}
+
+.input {
+    width: 200px;
+    padding: 12px 13px 12px 50px;
+    border-radius: 22px;
+    border: none;
+    color: #3498db;
+    font-size: 15px;
+
+}
+
+
+
+.lower {
+    background-color: rgba(225, 225, 225, 0.2);
+    /* 20% transparent light grey */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    /* Shadow with 20% opacity */
+    /* background-color: greenyellow; */
+    display: flex;
+    /* max-width: 80%; */
+    width: 60%;
+    height: 60%;
+    justify-content: space-around;
+
+    /* align-items: center; */
+    padding: 10px;
+    border-radius: 40px;
+
+
+}
+
+.left {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.pic {
+    width: 70%;
+    /* height: 100%; */
+}
+
+.pic img {
+    width: 100%;
+    border-radius: 50%;
+
+
+}
+
+.name-data>p {
+    color: steelblue
+}
+
+.name-data>h2 {
+    color: cadetblue;
+}
+
+.right {
+    width: 30%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 150px;
+    justify-content: space-evenly;
+    align-items: center;
+
+
+}
+
+.data {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+
+}
+
+.following {
+    color: rgba(255, 0, 150, 1)
+}
+
+.follower {
+    color: rgba(255, 0, 150, 1)
+}
+
+.repo {
+    color: rgba(255, 0, 150, 1)
+}
+
+
+
+.btn-div>button {
+    background-color: rgba(0, 204, 255, 0.8);
+    border: none;
+    border-radius: 12px;
+    color: white;
+    padding: 15px 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn-div>button:hover {
+    background: linear-gradient(45deg, rgba(255, 0, 150, 1), rgba(0, 204, 255, 1));
+}
+
+
+/* mobile devices :320-480px
+ tablets and ipads :481-768px
+  small screens :769-1024px
+   large screen :1025-1200px */
+
+
+@media screen and (min-width :320px) and (max-width: 480px) {
+
+
+
+
+
+    .container {
+        overflow: hidden;
+        width: 100vw;
+        height: 100vh;
+        /* margin-top: 50px; */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    h1 {
+        margin-bottom: 20px;
+        font-size: 25px;
+    }
+
+    .upper {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 0px;
+
+
+    }
+
+    .lower {
+        background-color: greenyellow;
+        display: flex;
+        /* min-width: 100%; */
+        min-width: 100%;
+        min-height: 81%;
+        justify-content: space-around;
+        align-items: center;
+        border-radius: 40px;
+        flex-direction: column;
+    }
+
+
+
+    .left {
+        width: 75%;
+        /* height: 56%; */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .name-data {
+        width: 100%;
+    }
+
+    .right {
+        width: 80%;
+        display: flex;
+        flex-direction: column;
+        gap: 88px;
+        align-items: center;
+        justify-content: space-evenly;
+    }
+
+    .btn-div>button {
+        text-align: center;
+        width: 100%;
+        /* padding: 15px 9px 18px 4px; */
+        justify-content: center;
+        text-align: center;
+        font-size: 17px;
+        background-color: orangered;
+        border: none;
+        border-radius: 21px;
+        cursor: pointer;
+    }
+
+
+}
+
+@media screen and (min-width :481px) and (max-width:768px) {
+
+    .container {
+        width: 100vw;
+        height: 100vh;
+        /* margin-top: 50px; */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 40px;
+        overflow: hidden;
+    }
+
+    .upper {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 0px;
+    }
+
+    h1 {
+        margin-bottom: 11px;
+    }
+
+    .lower {
+        background-color: greenyellow;
+        display: flex;
+        /* max-width: 80%; */
+        width: 100%;
+        height: 75%;
+        justify-content: flex-start;
+        align-items: center;
+        padding: 10px;
+        border-radius: 40px;
+    }
+
+    .left {
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .pic {
+        width: 80%;
+        /* height: 100%; */
+    }
+
+    .right {
+        width: 54%;
+        display: flex;
+        flex-direction: column;
+        gap: 118px;
+        justify-content: space-evenly;
+    }
+}
+
+@media screen and (min-width :769px) and (max-width:1024px) {}
